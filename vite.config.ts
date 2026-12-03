@@ -1,9 +1,9 @@
-import path from 'path'
-import {defineConfig} from 'vite'
-import reactRefresh from '@vitejs/plugin-react-refresh'
+import {join} from 'node:path'
 
-// https://vitejs.dev/config/
+import react from '@vitejs/plugin-react'
+import {defineConfig} from 'vite'
+
 export default defineConfig({
-  plugins: [reactRefresh()],
-  root: path.join(__dirname, 'demo'),
+  plugins: [react()],
+  root: join(import.meta.dirname, 'demo'),
 })

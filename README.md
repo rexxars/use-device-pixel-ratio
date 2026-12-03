@@ -10,9 +10,13 @@
 npm i use-device-pixel-ratio
 ```
 
+Requires React 18 or newer.
+
 ## Server rendering
 
 When rendering on the server or in browsers that do not support the `devicePixelRatio` property, it will default to `1` unless overriden by using the `defaultDpr` option.
+
+While hydrating server-rendered markup, the hook also returns the default, so the output matches what the server rendered. It re-renders with the actual DPR right after.
 
 ## Rounding/limiting
 

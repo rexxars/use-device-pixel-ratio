@@ -1,6 +1,7 @@
-import React from 'react'
-import ReactDOM from 'react-dom'
-import {useDevicePixelRatio} from '../index'
+import {StrictMode} from 'react'
+import {createRoot} from 'react-dom/client'
+
+import {useDevicePixelRatio} from '../src/index.ts'
 
 function Demo() {
   const dpr = useDevicePixelRatio()
@@ -11,9 +12,13 @@ function Demo() {
   )
 }
 
-ReactDOM.render(
-  <React.StrictMode>
+const container = document.getElementById('root')
+if (!container) {
+  throw new Error('Missing `#root` element')
+}
+
+createRoot(container).render(
+  <StrictMode>
     <Demo />
-  </React.StrictMode>,
-  document.getElementById('root')
+  </StrictMode>,
 )

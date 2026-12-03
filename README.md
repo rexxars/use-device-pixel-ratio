@@ -1,6 +1,6 @@
 # use-device-pixel-ratio
 
-[![npm version](https://img.shields.io/npm/v/use-device-pixel-ratio.svg?style=flat-square)](https://www.npmjs.com/package/use-device-pixel-ratio)[![npm bundle size](https://img.shields.io/bundlephobia/minzip/use-device-pixel-ratio?style=flat-square)](https://bundlephobia.com/result?p=use-device-pixel-ratio)[![npm weekly downloads](https://img.shields.io/npm/dw/use-device-pixel-ratio.svg?style=flat-square)](https://www.npmjs.com/package/use-device-pixel-ratio)
+[![npm version](https://npmx.dev/api/registry/badge/version/use-device-pixel-ratio?color=69E3EE)](https://npmx.dev/package/use-device-pixel-ratio) [![num dependendencies](https://npmx.dev/api/registry/badge/dependencies/use-device-pixel-ratio)](https://npmx.dev/package/use-device-pixel-ratio) [![npm weekly downloads](https://npmx.dev/api/registry/badge/downloads-week/use-device-pixel-ratio)](https://npmx.dev/package/use-device-pixel-ratio) [![install size](https://npmx.dev/api/registry/badge/size/use-device-pixel-ratio?color=00C16A)](https://npmx.dev/package/use-device-pixel-ratio)
 
 `useDevicePixelRatio()` is a React hook (and utility) that will tell you what the current device has as its Device Pixel Ratio (DPR). The hook is reactive - if the browser window moves to a different display with a different DPR, it will update automatically. If you only need to get the DPR statically, there is a function (`getDevicePixelRatio()`) equivalent.
 

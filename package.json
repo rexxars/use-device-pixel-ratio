@@ -49,7 +49,8 @@
     "test:jsdom": "vitest run --project jsdom",
     "test:browser": "vitest run --project browser*",
     "test:bun": "bun --bun vitest run --project node",
-    "test:deno": "deno run --allow-all --no-lock --node-modules-dir=manual npm:vitest run --project node"
+    "test:deno": "deno run --allow-all --no-lock --node-modules-dir=manual npm:vitest run --project node",
+    "changeset": "changeset"
   },
   "devDependencies": {
     "@changesets/changelog-github": "^2.0.1",
